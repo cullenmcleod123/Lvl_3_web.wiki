@@ -6,6 +6,6 @@
 *collage style sweatshirts
 *symple beanys
 
--the store name will be sweats n beans >
+-the store name will be sweats n beans 
 a s
 
